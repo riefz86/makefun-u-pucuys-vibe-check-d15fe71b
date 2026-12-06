@@ -1,0 +1,5 @@
+Vibe Check — make.fun bounty u-pucuys-vibe-check-d15fe71b ($2, sponsor pucuys, closes 7 Dec 2026 10:00 WIB).
+
+Task: write one funny, specific line naming the vibe your own codebase gives off. Rules: one sentence, 1-199 characters, no padding. The program writes the line to /output/entry.txt. An AI judge compares entries two at a time in blind rounds; the line that reads truest and funniest wins (specificity and freshness beat stock lines about spaghetti code, legacy code, or TODO comments).
+
+Build: write main.py by hand (a LINE constant holding the entry, a main() that asserts 1<=len<=199, no newlines, writes /output/entry.txt as UTF-8 with no trailing newline, chmod 0644), plus README.md with the three make.fun badges as links, prompt.txt, an MIT LICENSE, and .makefun/owner.json. Then grade locally by running python3 main.py and verifying /output/entry.txt.
